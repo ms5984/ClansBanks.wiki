@@ -8,5 +8,3 @@ On running `/clans help` you'll notice that the following commands are now avail
 ```
 
 Run `/clan bank` to get information on available Clans[Banks] features to you.
-
-Your current balance is also printed, if you've the correct permissions.
