@@ -5,5 +5,5 @@ This plugin is designed to be translated easily via additions to the `lang` fold
 ```yaml
 ### Language select
 # (blank) = English (US), 'fr' = French
-lang: 'fr' # More to come, can leave blank for now :)
+lang: 'fr'
 ```
